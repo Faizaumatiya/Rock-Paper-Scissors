@@ -36,8 +36,6 @@ Unlike the original console-based version, players can now play the game by clic
 - CSS3
 - JavaScript
 
-## Screenshot
-
 ## Screenshots
 
 ### 1. Game Start
