@@ -1,6 +1,6 @@
 # Rock Paper Scissors - UI Version
 
-This is the UI version of my Rock Paper Scissors game, built using HTML, CSS, and JavaScript as part of [The Odin Project](https://www.theodinproject.com/).
+This is the UI version of my Rock Paper Scissors game, built using HTML, CSS, and JavaScript as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors).
 
 Unlike the original console-based version, players can now play the game by clicking buttons instead of entering their choices through browser prompts.
 
