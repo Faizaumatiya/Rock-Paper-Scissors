@@ -1,19 +1,21 @@
 # Rock Paper Scissors 🪨📄✂️
 
 Play Rock Paper Scissors against the computer!
-I built this game twice as part of [The Odin Project](https://www.theodinproject.com/): first as a console game,
-then rebuilt it with a clickable interface once I learned DOM manipulation.
+I built this game twice as part of [The Odin Project](https://www.theodinproject.com/): first as a
+[console game](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors), then rebuilt it with a
+[clickable interface](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors)
+once I learned DOM manipulation.
 
 ## 🎮 Play it
 
-| Version                | How you play                                                      | Live game                                                                             | Code                           |
-| ---------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------ |
-| 🖱️ **UI version**      | Click Rock, Paper or Scissors buttons. First to 5 points wins     | **[▶ Play now](https://faizaumatiya.github.io/Rock-Paper-Scissors/ui-version/)**      | [View code](./ui-version)      |
-| ⌨️ **Console version** | Type your choice into popups; results show in the browser console | **[▶ Play now](https://faizaumatiya.github.io/Rock-Paper-Scissors/console-version/)** | [View code](./console-version) |
+| Version                | How you play                                                      | Live game                                                                             | Code                           | Odin lesson                                                                                                         |
+| ---------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| 🖱️ **UI version**      | Click Rock, Paper or Scissors buttons. First to 5 points wins     | **[▶ Play now](https://faizaumatiya.github.io/Rock-Paper-Scissors/ui-version/)**      | [View code](./ui-version)      | [Revisiting Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors) |
+| ⌨️ **Console version** | Type your choice into popups; results show in the browser console | **[▶ Play now](https://faizaumatiya.github.io/Rock-Paper-Scissors/console-version/)** | [View code](./console-version) | [Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors)                       |
 
 > **Playing the console version:** open the link, press **F12** (or **Cmd + Option + J** on Mac) to open the Console tab, then refresh the page to start.
 
-![Rock Paper Scissors gameplay](./ui-version/screenshots/gameplay.png)
+![Rock Paper Scissors gameplay](./ui-version/screenshots/game-over.png)
 
 ## What changed between the versions
 
@@ -44,4 +46,4 @@ cd Rock-Paper-Scissors/ui-version
 ---
 
 Built by [Faiza Umatiya](https://github.com/Faizaumatiya) as part of
-[The Odin Project](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors) Foundations course.
+[The Odin Project](https://www.theodinproject.com/) Foundations course.
