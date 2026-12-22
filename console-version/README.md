@@ -21,7 +21,7 @@ You chose: rock | Computer chose: scissors
 You win this round! Rock beats Scissors
 Score: You 1 - Computer 0
 ...
-🏆 Final result: You win the game 3 - 2!
+🏆 Final result: You win!
 ```
 
 ## How the code is organised
