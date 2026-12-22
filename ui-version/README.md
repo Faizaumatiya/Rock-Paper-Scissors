@@ -1,55 +1,51 @@
-# Rock Paper Scissors - UI Version
+# Rock Paper Scissors: UI Version 🖱️
 
-This is the UI version of my Rock Paper Scissors game, built using HTML, CSS, and JavaScript as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors).
+The rebuilt version of my game: click a button to play, and watch the score update on the page.
+Built for The Odin Project's [Revisiting Rock Paper Scissors lesson](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors),
+where I turned my [console version](../console-version) into a real interface using DOM manipulation.
 
-Unlike the original console-based version, players can now play the game by clicking buttons instead of entering their choices through browser prompts.
-
-## Features
-
-- Three buttons to select Rock, Paper, or Scissors.
-- Computer randomly selects its choice for each round.
-- Displays both the player's and computer's choices.
-- Displays the result of each round.
-- Keeps track of the running score.
-- Announces the winner when either the player or computer reaches 5 points.
-
-## What I Learned
-
-- DOM Manipulation: Creating and adding HTML elements using JavaScript.
-- Event Listeners: Using `addEventListener()` to respond to button clicks.
-- Functions: Calling functions and passing arguments.
-- Conditional Statements: Using `if...else` statements to determine the winner of each round.
-- Variables: Keeping track of player and computer scores.
-- Updating the DOM: Using `textContent` to display game results and scores dynamically.
-
-## How to Play
-
-1. Open the game in your browser.
-2. Click one of the three buttons: Rock, Paper, or Scissors.
-3. The computer will randomly select its choice.
-4. The round result and updated scores will be displayed on the webpage.
-5. The first player to reach 5 points wins the game.
-
-## Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
+**[▶ Play now](https://faizaumatiya.github.io/Rock-Paper-Scissors/ui-version/)** &nbsp;·&nbsp; Built with `html` `css` `javascript`
 
 ## Screenshots
 
-### 1. Game Start
+| Game start                                  | Gameplay                                 | Game over                                 |
+| ------------------------------------------- | ---------------------------------------- | ----------------------------------------- |
+| ![Game start](./screenshots/game-start.png) | ![Gameplay](./screenshots/game-play.png) | ![Game over](./screenshots/game-over.png) |
 
-![Game Start](/ui-version/screenshots/game-start.png)
+## How to play
 
-### 2. Gameplay
+1. Click **Rock**, **Paper** or **Scissors**
+2. The computer picks at the same time
+3. Both choices, the round result and the score appear on the page
+4. The first to **5 points** wins the game
 
-![Gameplay](/ui-version/screenshots/game-play.png)
+## How the page works
 
-### 3. Game Over
+- **Buttons and results are created with JavaScript:** `document.createElement()` builds the elements,
+  and `appendChild()` adds them to the page
+- **One click = one round:** each button has a `click` listener that calls `playRound()` with the player's choice
+- **The page updates live:** `textContent` shows the choices, the round result and the running score after every click
+- **The game ends at 5 points:** after each round, the code checks if either score has reached 5 and announces the winner
 
-![Game Over](/ui-version/screenshots/game-over.png)
+## From console to UI: what I had to change
 
-## Acknowledgements
+The game logic stayed almost the same. What changed was how it connects to the player:
 
-This project is part of [The Odin Project - Foundations Course](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/rock-paper-scissors).
+|                      | Console version         | UI version                                                         |
+| -------------------- | ----------------------- | ------------------------------------------------------------------ |
+| **Player's choice**  | Typed into a `prompt()` | Picked with a button click                                         |
+| **Showing results**  | `console.log()`         | Text on the page with `textContent`                                |
+| **Running the game** | A fixed 5-round loop    | No loop: each click plays one round, and the game ends at 5 points |
+
+Removing the loop was the biggest shift. Instead of the code asking for input, the code now **waits for the player to act**,
+which is how most interactive web apps work.
+
+## Challenges I ran into
+
+- Rethinking the game flow without a loop, so that each click drives the game forward
+- Making sure the score shows correctly after every round, not only at the end
+- Deciding what should happen to the buttons once someone wins
+
+---
+
+← [Back to the main project](../README.md) &nbsp;·&nbsp; Built as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors) Foundations course
